@@ -49,7 +49,8 @@ class ServersTable
                     ->toggleable(isToggledHiddenByDefault: true),
                 TextColumn::make('php_versions')
                     ->label('PHP')
-                    ->formatStateUsing(fn (?array $state): string => $state ? implode(', ', $state) : '–')
+                    ->badge()
+                    ->placeholder('–')
                     ->toggleable(),
                 TextColumn::make('contract_expires_at')
                     ->label('Vertragsende')

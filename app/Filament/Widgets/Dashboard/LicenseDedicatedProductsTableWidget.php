@@ -3,6 +3,7 @@
 namespace App\Filament\Widgets\Dashboard;
 
 use App\Filament\Resources\LicenseProducts\LicenseProductResource;
+use App\Models\LicenseProduct;
 use App\Services\Dashboard\LicenseUsageDashboardQuery;
 use Filament\Tables\Columns\TextColumn;
 use Filament\Tables\Table;
